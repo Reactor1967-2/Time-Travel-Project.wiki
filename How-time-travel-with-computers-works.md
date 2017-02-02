@@ -100,7 +100,10 @@ Now, you need to hit computer files that are good time travel media files. The g
 
 Here is how I generate binary files directly without check-sums. I treat the binary file as a number in a numerical base. I get a high number and a low number then I feed my program difference files to construct the targets in between the high and the low. The difference files can be constructed how ever anyone wants to construct them. I call the program that does this timescanner.cpp It is in my code. I also use this method as a guidance and control system for everything I have talked about here.
 
+
+
 High file or check-sum - difference (file or check-sum)
+
 Constructed target 1
 Constructed target 2
 Constructed target 3
@@ -108,7 +111,9 @@ Constructed target 3
 .
 .
 E
+
 Low file or check-sum + difference (file or check-sum)
+
 
 In conclusion EINSTEIN SAID ALL SPACE-TIME EXIST AT THE SAME TIME. SO ALL COMPUTER FILES EXIST AT THE SAME TIME TOO. THAT MEANS THEY CAN BE DE-CRYPTED OUT OF SPACE-TIME AND I HAVE SHOWN THE WORLD HOW TO DO THAT. 
 
