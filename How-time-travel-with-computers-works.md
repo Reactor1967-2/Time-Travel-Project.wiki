@@ -52,6 +52,8 @@ And recently I started using what I call the pendulum algorithm. When I find a f
 A base power check-sum is byte * (base^file pointer) + ....E
 126 * (256 ^ 0) + 182 * (256 ^ 1) + 255 (256 ^ 2)......E
 The base here is 256. 
+
+Here is how to decode a base power check-sum
 // Begin decode algorithm
 This is de-codable this way:
 (max byte-- ) * (base^file pointer) until the result is equal to or less than the check-sum.
@@ -96,6 +98,8 @@ HERE IS THE GUIDANCE AND CONTROL SYSTEM FOR THE TIME TRAVEL VEHICLE.
 
 Now, you need to hit computer files that are good time travel media files. The guidance and control system is:
 
+Here is how I generate binary files directly without check-sums. I treat the binary file as a number in a numerical base. I get a high number and a low number then I feed my program difference files to construct the targets in between the high and the low. The difference files can be constructed how ever anyone wants to construct them. I call the program that does this timescanner.cpp It is in my code. I also use this method as a guidance and control system for everything I have talked about here.
+
 High file or check-sum - difference (file or check-sum)
 Constructed target 1
 Constructed target 2
@@ -106,6 +110,6 @@ Constructed target 3
 E
 Low file or check-sum + difference (file or check-sum)
 
-This has been my class today in my blog on how to time travel with a computer. EINSTEIN SAID ALL SPACE-TIME EXIST AT THE SAME TIME. SO ALL COMPUTER FILES EXIST AT THE SAME TIME TOO. THAT MEANS THEY CAN BE DE-CRYPTED OUT OF SPACE-TIME AND I HAVE SHOWN THE WORLD HOW TO DO THAT. TAKE THIS COMPUTER TIME TRAVEL WORLD. TAKE IT!!!!!
+In conclusion EINSTEIN SAID ALL SPACE-TIME EXIST AT THE SAME TIME. SO ALL COMPUTER FILES EXIST AT THE SAME TIME TOO. THAT MEANS THEY CAN BE DE-CRYPTED OUT OF SPACE-TIME AND I HAVE SHOWN THE WORLD HOW TO DO THAT. 
 
 OLD TIME TRAVELERS NEVER DIE. THEY JUST GET A NEW TIME MACHINE. REACTOR1967
