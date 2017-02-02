@@ -105,12 +105,19 @@ Here is how I generate binary files directly without check-sums. I treat the bin
 High file or check-sum - difference (file or check-sum)
 
 Constructed target 1
+
 Constructed target 2
+
 Constructed target 3
+
 .
+
 .
+
 .
+
 E
+
 
 Low file or check-sum + difference (file or check-sum)
 
