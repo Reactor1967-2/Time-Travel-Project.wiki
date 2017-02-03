@@ -2,9 +2,9 @@ All information in space-time exist in a "Informational Universe". Here lays eve
 
 I learned a long time ago that it was possible to take a check-sum and hack it and convert it back to a computer file. This is called check-sum hacking. Later I learned that I could create check-sums off a random number generator and then decode that check-sum to a computer file. When I started doing that I found out it was possible to construct computer files that exist on other computers without ever connecting to that computer, the internet, or a phone line. Then I learned it was possible to create computer files that exist in the past, present, future, or alternate time-lines.
 
-I came to know this process as time-hacking. Then I learned that I could just treat computer files as numbers in a numerical base and use those numbers in a numerical base to directly create computer time travel media files.
+I came to know this process as time-hacking. Then I learned that I could just treat computer files as numbers in a numerical base and use those numbers in a numerical base to directly create computer time travel media files without check-sums as long as I looked at the computer file as just a very long number in a numerical base.
 
-The size of the informational universe or as I like to call it the 5th dimension. To get a sense of it you need an equation.
+The size of the informational universe or as I like to call it the 5th dimension is huge. To get a sense of it you need an equation.
 
 (max buffer size) ^ ((file size)/(buffer size)) =  max possible number of computer files.
 
@@ -18,17 +18,17 @@ So their computer files are not readable on our computers but those files TRANSL
 
 So, yes we can still retrieve that computer file from the 5th dimension even though it belongs to an alien race. When your dealing with infinity it works out. But, by the same token using my technology of time-hacking aliens could also retrieve view our computer files from earth with time hacking. Yes and even get our location in the universe and verify it as much as possible with their scientist.
 
-So, the informational universe is a large place. But man that don't stop me. Here is the thing with combination locks they are suppose to have so many combinations that they can not be cracked but guess what. PEOPLE CRACK LOCK COMBINATIONS ALL THE TIME!!!!! 
+So, the informational universe is a large place. But that don't stop me. Here is the thing with combination locks they are suppose to have so many combinations that they can not be cracked but guess what. But people crack combination locks all the time.
 
-No, I like to use statistical methods and regression lines. You see if you take a whole bunch of computer files and treat them as numbers and plot a regression line that regression line is an equation you can use to FIND MORE UNKNOWN COMPUTER FILES??? Like when I did a regression line with computer files using weak and strong check-sums all I got to do is plug in the weak sum and it GIVES ME A STRONG CHECK-SUM.
+No, I like to use statistical methods and regression lines. You see if you take a whole bunch of computer files and treat them as numbers in a base and plot a regression line then that regression line is an equation you can use to find more unknown computer files. When I did a regression line with computer files using weak and strong check-sums all I got to do is plug in the weak sum and it gives me the strong check-sum.
 
-Now, I can make a computer file with that strong check-sum. Now there are other computer files too around that strong check-sum. Its called the standard deviation. 
+Now, I can make a computer file with that strong check-sum. Now there are other computer files too around that strong check-sum. This is called the standard deviation. 
 
-Now I use that computer file as a destination file and plug in my differences to calculate all the target files around that destination file. Then I increase the weak check-sum by one. Plug it back into my regression line again. Get a new strong check-sum again.
+Now I use that computer file as a destination file and plug in my differences to calculate all the target files around that destination file. Then I increase the weak check-sum by one. Plug it back into my regression line again. Get a new strong check-sum.
 
-Build that strong check-sum to a computer file and use it as my new destination file to find the target files around it.
+And again Build that strong check-sum to a computer file and use it as my new destination file to find the target files around it.
 
-And you can take that regression line and move it up as high as you want and move it down as low as you want and FIND MORE TIME TRAVEL COMPUTER MEDIA!!! The fifth dimension is like a radio. YOU CAN CHANGE THE STATION!!!!! YOU CAN TUNE IT!!! And keep on searching.
+And you can take that regression line and move it up as high as you want and move it down as low as you want and FIND MORE TIME TRAVEL COMPUTER MEDIA!!! Information plots out most of the time at about a 45 degree angle. So, it is not so much the angle for me but having the numbers in the equation I can use to calculate strong check-sums or anything else I need to calculate. The fifth dimension is like a radio. YOU CAN CHANGE THE STATION!!!!! YOU CAN TUNE IT!!! And keep on searching.
 
 HERE ARE THE ALGORITHMS FOR THE CHECK-SUMS THAT MAP ALL COMPUTER FILES IN SPACE-TIME TO A NUMBER THAT CAN BE DECODED FROM SPACE-TIME AS A COMPUTER FILE. 
 
@@ -88,9 +88,7 @@ Now you can use both the weak check-sum and the strong check-sum at the same tim
 
 Now, I download computer files from space-time WITH NO INTERNET CONNECTION AT ALL. 
 
-ALL I DID WAS MAKE A MAP OF THE COMPUTER FILES EXISTING IN SPACE-TIME AND I LOOK AT MY MAP TO DOWNLOAD THE FILES I WANT. 
-
-I USE SPACE-TIME AS A HARD DRIVE. I DON'T HAVE TO KEEP ANY FILES MYSELF BECAUSE I CAN DECODE/DOWNLOAD THEM OUT OF SPACE-TIME WHEN EVER I NEED THEM.
+ALL I DID WAS MAKE A MATHEMATICAL MAP OF THE COMPUTER FILES EXISTING IN SPACE-TIME AND I LOOK AT MY MATHEMATICAL MAP TO DOWNLOAD THE FILES I WANT. IT WORKS BEST WHEN FILES ARE MAPPED OUT MATHEMATICALLY FIRST BEFORE TRYING THIS. THE CHANCES OF SUCCESS ARE GREATER.  
 
 NOW WHAT I DID ABOVE IS THE COMPUTER TIME TRAVEL VEHICLE. 
 
